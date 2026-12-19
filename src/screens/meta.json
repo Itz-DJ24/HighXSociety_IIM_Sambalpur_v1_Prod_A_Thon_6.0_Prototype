@@ -1,0 +1,66 @@
+{
+ "Agent": {
+  "phone": true,
+  "title": "Bharosa agent desk"
+ },
+ "AgentWeb": {
+  "phone": false,
+  "title": "Bharosa agent console"
+ },
+ "Landing": {
+  "phone": false,
+  "title": "Bharosa landing page"
+ },
+ "LenderWeb": {
+  "phone": false,
+  "title": "Bharosa lending partner console"
+ },
+ "Main": {
+  "phone": true,
+  "title": "Bharosa operator home"
+ },
+ "Onboard": {
+  "phone": true,
+  "title": "Bharosa WhatsApp onboarding"
+ },
+ "OperatorProfile": {
+  "phone": false,
+  "title": "Bharosa operator profile for shippers"
+ },
+ "PayPOD": {
+  "phone": true,
+  "title": "Bharosa pay on POD"
+ },
+ "Payments": {
+  "phone": true,
+  "title": "Bharosa payments"
+ },
+ "Record": {
+  "phone": true,
+  "title": "Bharosa full record"
+ },
+ "ReturnLoads": {
+  "phone": true,
+  "title": "Bharosa return-load offers"
+ },
+ "Shipper": {
+  "phone": false,
+  "title": "Bharosa for shippers"
+ },
+ "ShipperDash": {
+  "phone": false,
+  "title": "Bharosa shipper dashboard"
+ },
+ "ShipperMobile": {
+  "phone": true,
+  "title": "Bharosa shipper booking on phone"
+ },
+ "ShipperTrack": {
+  "phone": true,
+  "title": "Bharosa shipper tracking and delivery"
+ },
+ "Trip": {
+  "phone": true,
+  "title": "Bharosa live trip"
+ }
+}
